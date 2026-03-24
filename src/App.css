@@ -1,0 +1,29 @@
+/*
+  Basic starter layout styles for the sample App component.
+  These are intentionally lightweight so they're easy to customize.
+*/
+.app {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 2rem;
+}
+
+.card {
+  width: min(680px, 100%);
+  background: white;
+  border-radius: 14px;
+  padding: 1.5rem;
+  box-shadow: 0 10px 30px rgba(16, 42, 67, 0.1);
+}
+
+h1 {
+  margin-top: 0;
+}
+
+code {
+  background: #e9f2ff;
+  color: #243b53;
+  padding: 0.1rem 0.35rem;
+  border-radius: 6px;
+}
